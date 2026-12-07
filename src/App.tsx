@@ -41,7 +41,7 @@ function App() {
   if (!started) {
     return (
       <div className="home">
-        <h1>React Quiz App</h1>
+        <h1>Quiz</h1>
 
         <p>Prófaðu þekkinguna þína!</p>
 

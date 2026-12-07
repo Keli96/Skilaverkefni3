@@ -26,14 +26,14 @@ export const questions: Question[] = [
   },
   {
     id: 4,
-    question: "Hvaða tungumál er React skrifað í?",
-    options: ["Python", "Java", "JavaScript", "C#"],
+    question: "Hvaða gjaldeyri er notaður í Japan?",
+    options: ["Dollari", "Evra", "Yen", "Pund"],
     correctIndex: 2,
   },
   {
     id: 5,
-    question: "Hvaða dýr er kallað konungur dýranna?",
-    options: ["Tígrisdýr", "Ljón", "Úlfur", "Fíll"],
-    correctIndex: 1,
+    question: "Hvað af eftirfarandi er stærsta dýrið?",
+    options: ["Selur", "Ljón", "Úlfur", "Fíll"],
+    correctIndex: 3,
   },
 ];
